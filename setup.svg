@@ -13,6 +13,6 @@
 <text class="t2" x="24" y="86" font-size="12">CPU</text><text class="t1" x="104" y="86" font-size="13">AMD Ryzen 7 7800X3D</text>
 <text class="t2" x="24" y="110" font-size="12">GPU</text><text class="t1" x="104" y="110" font-size="13">NVIDIA GeForce RTX 5080</text>
 <text class="t2" x="24" y="134" font-size="12">RAM</text><text class="t1" x="104" y="134" font-size="13">32 GB</text>
-<text class="t2" x="24" y="158" font-size="12">Displays</text><text class="t1" x="104" y="158" font-size="13">32&quot; 1440p 180 Hz + 22&quot; 1080p 60 Hz</text>
+<text class="t2" x="24" y="158" font-size="12">Displays</text><text class="t1" x="104" y="158" font-size="13">22&quot; 1080p 60 Hz</text>
 <text class="t2" x="24" y="182" font-size="12">Shell</text><text class="t1" x="104" y="182" font-size="13">fish</text>
 </svg>
